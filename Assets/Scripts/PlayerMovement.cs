@@ -13,6 +13,7 @@ public class PlayerMove : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
         rb = GetComponent<Rigidbody>();
+        Debug.Log("First commit Change");
     }
 
     void Update()
